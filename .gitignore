@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+logs_*/
+.venv/
+venv/
+allure-results/
