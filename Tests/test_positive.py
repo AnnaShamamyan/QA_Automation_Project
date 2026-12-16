@@ -7,7 +7,7 @@ from TestData import data
 
 
 @pytest.mark.positive
-def test_search_returns_results(browser, logging_setup):
+def test_positive_case(browser, logging_setup):
 
     logging.info("Starting positive test")
 
